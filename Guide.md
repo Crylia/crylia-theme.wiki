@@ -19,7 +19,7 @@ If you got all of them you shouldn't face any problems.
 |Name|Description|Why|Where|
 |:-:|:-:|:-:|:-:|
 |xfce4-power-manager|Manages Power|easier than doing it in your terminal|package manager|
-|JetBrainsMono Nerd Font| A really good font and the default | It looks nice :)| [here]()|
+|JetBrainsMono Nerd Font| A really good font and the default | It looks nice :)| [here](https://www.nerdfonts.com/font-downloads)|
 |blueman| bluetooth stuff| makes it easy to connect/search etc| package manager|
 
 These are just some examples, you are free to use whatever you want.
@@ -27,6 +27,8 @@ These are just some examples, you are free to use whatever you want.
 ## HOW TO
 
 First of all, no you don't need to know Lua, but it helps. Lua is luckily very simple and quick to learn, so if you want to make any bigger change you can absolutely do it!
+
+It is also highly recommended to take a look into the docs before asking any questions if x.y is possible  [Docs](https://awesomewm.org/apidoc/)
 
 If you want to change some stuff then you want to read carefully.
 
@@ -45,7 +47,7 @@ This file contains all theme variables
 
 ### /src/core/rules.lua
 
-Rules define behaviour for clients, for example if a client should always be floating or never maximize. [Docs]()
+Rules define behaviour for clients, for example if a client should always be floating or never maximize.
 
 ### /src/mappings/global_keys.lua
 
