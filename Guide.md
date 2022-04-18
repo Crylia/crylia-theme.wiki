@@ -4,15 +4,15 @@
 
 |Name|Description|Why|Where|
 |:-:|:-:|:-:|:-:|
-|awesomewm-git| The window manager | The git version is needed as some stuff is different | [github]() |
-| rofi | The application launcher | You want to get the newest version from their git page|[github]()|
-| picom | Compositor | Neede for animations, you will also need the right version | [github]() |
-| bluetoothctl | bluetooth | Not required, but if you want bluetooth you should have it installed anyway | package manager|
+|awesomewm-git| The window manager | The git version is needed as some stuff is different | [github](https://github.com/awesomeWM/awesome) |
+| rofi | The application launcher | You want to get the newest version from their git page|[github](https://github.com/davatorium/rofi)|
+| picom | Compositor | Needed for animations, you will also need the right version | [github](https://github.com/jonaburg/picom) |
+| bluetoothctl | Bluetooth | Not required, but if you want Bluetooth you should have it installed anyway | package manager|
 | pacmd / pactl / playerctl | audio | needed for volume control and the widget | package manager |
 | upower | battery management | Should be installed by default | package manager |
 | xbacklight | monitor brightness | Useful if you plan to change your brightness any time soon | package manager |
 
-If you got all of them you should't face any problems.
+If you got all of them you shouldn't face any problems.
 
 ## Recommended packages
 
@@ -24,9 +24,9 @@ If you got all of them you should't face any problems.
 
 These are just some examples, you are free to use whatever you want.
 
-## HOWTO
+## HOW TO
 
-First of all, no you don't need to know lua, but it helps. Lua is luckily very simple and quick to learn, so if you want to make any bigger change you can absolutely do it!
+First of all, no you don't need to know Lua, but it helps. Lua is luckily very simple and quick to learn, so if you want to make any bigger change you can absolutely do it!
 
 If you want to change some stuff then you want to read carefully.
 
@@ -36,7 +36,7 @@ Here is where you can do most changes, from you dock programs to fonts or networ
 
 ### /src/theme/colors.lua
 
-Here are all color variables saved, you dont wanna change this file, but rather the file that the color is applied to
+Here are all color variables saved, you don't wanna change this file, but rather the file that the color is applied to
 I did it this way because It was easier for me.
 
 ### /src/theme/theme_variables.lua
@@ -53,7 +53,7 @@ Global keys are shortcuts independent from any client e.g. open new terminal or 
 
 ### /src/mappings/client_keys.lua
 
-Client keys are shortcuts that only work on a given client e.g. close window, minimize or fullscreen window.
+Client keys are shortcuts that only work on a given client e.g. close window, minimize or full screen window.
 
 ### /src/mappings/global_buttons.lua and client_buttons.lua
 
@@ -69,7 +69,7 @@ In this file you can choose which widgets go on which screen and also remove or 
 
 ### /src/crylia_bar/dock.lua
 
-Very badly written and chaotic dock, doesnt work with everything and might break.
+Very badly written and chaotic dock, doesn't work with everything and might break.
 
 ### /src/crylia_bar/center_bar.lua
 
@@ -101,13 +101,13 @@ Better not touch anything, the auto start just executed every program you've spe
 
 2. You will need an up to date awesome-git and rofi installation, otherwise nothing will work properly
 
-3. This config is still in early development, there are major bugs I dont know or don't have the time to solve.
+3. This config is still in early development, there are major bugs I don't know or don't have the time to solve.
 
 ## Default behaviour 
 
 If you plan to leave most stuff default then you can look up how stuff works here
 
-Most importantly you can check [here]() for an ordered keybind list.
+Most importantly you can check [here]() for an ordered key bind list.
 
 With **\<Super\>** + **\<D\>** you can open rofi to launch applications or use **\<Super\>**/**\<Alt\>** + **\<Tab\>** to alt tab
 
@@ -120,18 +120,18 @@ The systray is up to how the programs work.
 
 The tags can be switched either with **\<Super\>** + **\<1-9\>** or by clicking on it. If you want to move a window use **\<Super\>** + **\<Shift\>** + **\<1-9\>**
 
-The tasklist in the middle can be left clicked to minimize the window, or right clicked to close it.
+The task list in the middle can be left clicked to minimize the window, or right clicked to close it.
 
 You can also close windows with **\<Super\>** + **\<Q\>** or minimize them with **\<Super\>** + **\<N\>**
 
 On the right side is the Battery, Network and Bluetooth widget. All of them will start a program when clicked.
-The bluetooth widget will turn on/off when right clicked.
+The Bluetooth widget will turn on/off when right clicked.
 
 The Volume widget can be clicked to mute/unmute
 
-The keylayout widget can be clicked to reveal a layout selection, or you can press **\<Super\>** + **\<Space\>**
+The key layout widget can be clicked to reveal a layout selection, or you can press **\<Super\>** + **\<Space\>**
 
-The Calender will soon tm open a calender OSD
+The Calender will soon<sup>tm</sup> open a calender OSD
 
 The clock does nothing but fart
 
