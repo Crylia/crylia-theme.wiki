@@ -109,7 +109,7 @@ Better not touch anything, the auto start just executed every program you've spe
 
 If you plan to leave most stuff default then you can look up how stuff works here
 
-Most importantly you can check [here]() for an ordered key bind list.
+Most importantly you can check **\<Super\>** + **\<S\>** for an ordered key bind list.
 
 With **\<Super\>** + **\<D\>** you can open rofi to launch applications or use **\<Super\>**/**\<Alt\>** + **\<Tab\>** to alt tab
 
