@@ -18,7 +18,6 @@ If you got all of them you shouldn't face any problems.
 
 |Name|Description|Why|Where|
 |:-:|:-:|:-:|:-:|
-|xfce4-power-manager|Manages Power|easier than doing it in your terminal|package manager|
 |JetBrainsMono Nerd Font| A really good font and the default | It looks nice :)| [here](https://www.nerdfonts.com/font-downloads)|
 |blueman| bluetooth stuff| makes it easy to connect/search etc| package manager|
 
