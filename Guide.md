@@ -10,7 +10,7 @@
 | bluetoothctl | Bluetooth | Not required, but if you want Bluetooth you should have it installed anyway | package manager|
 | pacmd / pactl / playerctl | audio | needed for volume control and the widget | package manager |
 | upower | battery management | Should be installed by default | package manager |
-| xbacklight | monitor brightness | Useful if you plan to change your brightness any time soon | package manager |
+| xfce4-power-manager | monitor brightness | Needed in order to control backlight | package manager |
 
 If you got all of them you shouldn't face any problems.
 
